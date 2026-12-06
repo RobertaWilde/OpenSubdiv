@@ -1,0 +1,17 @@
+{
+  "root": "/home/dev/feedback/uid72130",
+  "B": "/home/dev/feedback/uid72130",
+  "sha": "f287c084ccae4c43dda4ed6e97a0ffd29bd4c7bd",
+  "wslDistro": "Ubuntu-26.04",
+  "source": {
+    "owner": "PixarAnimationStudios",
+    "repo": "OpenSubdiv",
+    "sha": "f287c084ccae4c43dda4ed6e97a0ffd29bd4c7bd"
+  },
+  "fork": {
+    "owner": "RobertaWilde",
+    "repo": "OpenSubdiv",
+    "cloneUrl": "https://github.com/RobertaWilde/OpenSubdiv.git"
+  },
+  "at": "2026-12-06T21:21:28.268Z"
+}

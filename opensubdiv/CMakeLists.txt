@@ -92,6 +92,8 @@ if (NOT NO_LIB)
 
     add_subdirectory(bfr)
 
+    add_subdirectory(boundaryalign)
+
     add_subdirectory(osd)
 
     #---------------------------------------------------------------------------
@@ -114,6 +116,7 @@ if (NOT NO_LIB)
         $<TARGET_OBJECTS:vtr_obj>
         $<TARGET_OBJECTS:far_obj>
         $<TARGET_OBJECTS:bfr_obj>
+        $<TARGET_OBJECTS:boundaryalign_obj>
         $<TARGET_OBJECTS:osd_cpu_obj>
     )
 
@@ -178,6 +181,7 @@ if (NOT NO_LIB)
             $<TARGET_OBJECTS:vtr_obj>
             $<TARGET_OBJECTS:far_obj>
             $<TARGET_OBJECTS:bfr_obj>
+            $<TARGET_OBJECTS:boundaryalign_obj>
             $<TARGET_OBJECTS:osd_cpu_obj>
         )
 
@@ -259,6 +263,7 @@ if (NOT NO_LIB)
         get_directory_property(HBR_HEADER_FILES DIRECTORY ${PROJECT_SOURCE_DIR}/opensubdiv/hbr DEFINITION PUBLIC_HEADER_FILES)
         get_directory_property(VTR_HEADER_FILES DIRECTORY ${PROJECT_SOURCE_DIR}/opensubdiv/vtr DEFINITION PUBLIC_HEADER_FILES)
         get_directory_property(BFR_HEADER_FILES DIRECTORY ${PROJECT_SOURCE_DIR}/opensubdiv/bfr DEFINITION PUBLIC_HEADER_FILES)
+        get_directory_property(BOUNDARYALIGN_HEADER_FILES DIRECTORY ${PROJECT_SOURCE_DIR}/opensubdiv/boundaryalign DEFINITION PUBLIC_HEADER_FILES)
 
 
         foreach(file ${OSD_HEADER_FILES})
@@ -285,6 +290,10 @@ if (NOT NO_LIB)
             list(APPEND PUBLIC_HEADER_FILES "bfr/${file}")
         endforeach(file)
 
+        foreach(file ${BOUNDARYALIGN_HEADER_FILES})
+            list(APPEND PUBLIC_HEADER_FILES "boundaryalign/${file}")
+        endforeach(file)
+
         list(APPEND PUBLIC_HEADER_FILES "version.h")
 
         #static framework
@@ -295,6 +304,7 @@ if (NOT NO_LIB)
             $<TARGET_OBJECTS:vtr_obj>
             $<TARGET_OBJECTS:far_obj>
             $<TARGET_OBJECTS:bfr_obj>
+            $<TARGET_OBJECTS:boundaryalign_obj>
             $<TARGET_OBJECTS:osd_cpu_obj>
             $<$<TARGET_EXISTS:osd_gpu_obj>:$<TARGET_OBJECTS:osd_gpu_obj>>
             ${OPENGL_LOADER_OBJS}
@@ -344,6 +354,7 @@ if (NOT NO_LIB)
                 $<TARGET_OBJECTS:vtr_obj>
                 $<TARGET_OBJECTS:far_obj>
                 $<TARGET_OBJECTS:bfr_obj>
+                $<TARGET_OBJECTS:boundaryalign_obj>
                 $<TARGET_OBJECTS:osd_cpu_obj>
                 $<$<TARGET_EXISTS:osd_gpu_obj>:$<TARGET_OBJECTS:osd_gpu_obj>>
                 ${OPENGL_LOADER_OBJS}

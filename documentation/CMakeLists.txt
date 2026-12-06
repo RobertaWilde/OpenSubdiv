@@ -48,6 +48,7 @@ if (DOCUTILS_FOUND AND Python_Interpreter_FOUND)
         additional_resources.rst
         api_overview.rst
         bfr_overview.rst
+        boundary_alignment.rst
         cmake_build.rst
         code_examples.rst
         compatibility.rst
